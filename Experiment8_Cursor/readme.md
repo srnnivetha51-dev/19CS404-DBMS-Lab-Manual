@@ -134,7 +134,7 @@ END;
 
 The program should display the employee details or an error message.
 
----
+
 
 ### **Question 2: Parameterized Cursor with Exception Handling**
 
@@ -216,7 +216,7 @@ END;
 
 The program should display the employee details within the specified salary range or an error message if no data is found.
 
----
+
 
 ### **Question 3: Cursor FOR Loop with Exception Handling**
 
@@ -283,7 +283,7 @@ END;
 
 The program should display employee names with their department numbers or the appropriate error message if no data is found.
 
----
+
 
 ### **Question 4: Cursor with `%ROWTYPE` and Exception Handling**
 
@@ -436,9 +436,9 @@ END;
 
 ```
 **Output:**  
-![Uploading Screenshot 2026-11-19 085420.png…]()
+<img width="410" height="397" alt="Screenshot 2026-11-27 101109" src="https://github.com/user-attachments/assets/cfa40a66-d695-4352-9465-1dd2e0981c54" />
 
-
+**RESULT:** 
 The program should update employee salaries and display a message, or it should display an error message if no data is found.
 
 ---
