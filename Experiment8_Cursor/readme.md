@@ -438,10 +438,8 @@ END;
 **Output:**  
 <img width="410" height="397" alt="Screenshot 2026-11-27 101109" src="https://github.com/user-attachments/assets/cfa40a66-d695-4352-9465-1dd2e0981c54" />
 
-**RESULT:** 
 The program should update employee salaries and display a message, or it should display an error message if no data is found.
 
----
 
 ## RESULT
 Thus, the program successfully executed and displayed employee details using a cursor. 
