@@ -78,7 +78,8 @@ SELECT * FROM employee_log10;
 
 **Expected Output:**
 - A new entry is added to the `employee_log` table each time a new record is inserted into the `employees` table.
-<img width="232" height="132" alt="image" src="https://github.com/user-attachments/assets/b99db7b8-8e1b-422e-b838-e90ecbde9eb8" />
+<img width="470" height="165" alt="image" src="https://github.com/user-attachments/assets/41cc2149-a830-4ace-b896-b7b66cb13893" />
+
 
 ---
 
@@ -174,7 +175,7 @@ SELECT * FROM products10;
 ```
 **Expected Output:**
 - The `last_modified` column in the `products` table is updated automatically to the current date and time when any record is updated.
-<img width="227" height="140" alt="image" src="https://github.com/user-attachments/assets/9b46f4f3-8407-40e8-9e37-10ddc19b1a77" />
+<img width="467" height="157" alt="image" src="https://github.com/user-attachments/assets/b44146bd-5d01-487a-b0bd-f20e2b0ad74c" />
 
 ---
 
@@ -245,7 +246,8 @@ SELECT * FROM audit_log10;
 ```
 **Expected Output:**
 - The `audit_log` table will maintain a count of how many updates have been made to the `customer_orders` table.
-<img width="233" height="137" alt="image" src="https://github.com/user-attachments/assets/e050b7b8-d8a8-4c6b-bd00-aafd52bc733d" />
+<img width="469" height="156" alt="image" src="https://github.com/user-attachments/assets/20721d9d-a353-463e-92eb-711458c9559f" />
+
 
 ---
 
