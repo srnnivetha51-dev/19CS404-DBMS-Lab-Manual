@@ -198,7 +198,6 @@ EXEC print_table(5);
 Multiplication table of 5:  
 
 <img width="984" height="709" alt="image" src="https://github.com/user-attachments/assets/167e840d-fe8b-40b6-a5d9-2d39d90f2d96" />
-<img width="984" height="709" alt="image" src="https://github.com/user-attachments/assets/b6733739-8e7d-4a6a-bcfd-c8c794e82212" />
 
 ## RESULT
 Thus, the PL/SQL programs using procedures and functions were written, compiled, and executed successfully.
