@@ -107,8 +107,11 @@ CREATE TABLE Table_Name (
 Create a table named Attendance with the following constraints:
 
 -AttendanceID as INTEGER should be the primary key.
+
 -EmployeeID as INTEGER should be a foreign key referencing Employees(EmployeeID).
+
 -AttendanceDate as DATE.
+
 -Status as TEXT should be one of 'Present', 'Absent', 'Leave'.
 
 
@@ -131,8 +134,11 @@ Foreign Key (EmployeeID) references Employees(EmployeeID)
 Create a table named Products with the following constraints:
 
 ProductID as INTEGER should be the primary key.
+
 ProductName as TEXT should be unique and not NULL.
+
 Price as REAL should be greater than 0.
+
 StockQuantity as INTEGER should be non-negative.
 
 ```
@@ -153,8 +159,11 @@ StockQuantity Integer check (StockQuantity>0)
 Create a table named Shipments with the following constraints:
 
 ShipmentID as INTEGER should be the primary key.
+
 ShipmentDate as DATE.
+
 SupplierID as INTEGER should be a foreign key referencing Suppliers(SupplierID).
+
 OrderID as INTEGER should be a foreign key referencing Orders(OrderID).
 
 ```
@@ -190,8 +199,11 @@ Alter table Student_details add column Address VARCHAR(100);
 Create a table named Customers with the following columns:
 
 CustomerID as INTEGER
+
 Name as TEXT
+
 Email as TEXT
+
 JoinDate as DATETIME
 
 ```
@@ -277,8 +289,11 @@ values(208,'Sophia Johns','F','Science',not null);
 Create a table named ProjectAssignments with the following constraints:
 
 1.AssignmentID as INTEGER should be the primary key.
+
 2.EmployeeID as INTEGER should be a foreign key referencing Employees(EmployeeID).
+
 3.ProjectID as INTEGER should be a foreign key referencing Projects(ProjectID).
+
 4.AssignmentDate as DATE should be NOT NULL.
 
 ```
