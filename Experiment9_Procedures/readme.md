@@ -196,11 +196,7 @@ EXEC print_table(5);
 ```
 **Expected Output:**  
 Multiplication table of 5:  
-5 x 1 = 5  
-5 x 2 = 10  
-5 x 3 = 15  
-...  
-5 x 10 = 50
+
 <img width="984" height="709" alt="image" src="https://github.com/user-attachments/assets/167e840d-fe8b-40b6-a5d9-2d39d90f2d96" />
 <img width="984" height="709" alt="image" src="https://github.com/user-attachments/assets/b6733739-8e7d-4a6a-bcfd-c8c794e82212" />
 
