@@ -104,125 +104,201 @@ CREATE TABLE Table_Name (
 ```
 
 **Question 1**
---
--- Paste Question 1 here
+Create a table named Attendance with the following constraints:
 
-```sql
--- Paste your SQL code below for Question 1
+-AttendanceID as INTEGER should be the primary key.
+-EmployeeID as INTEGER should be a foreign key referencing Employees(EmployeeID).
+-AttendanceDate as DATE.
+-Status as TEXT should be one of 'Present', 'Absent', 'Leave'.
+
+
+```
+create table Attendance(
+AttendanceID Integer primary Key,
+EmployeeID Integer,
+AttendanceDate Date,
+Status Text check (Status IN('Present','Absent','Leave')),
+Foreign Key (EmployeeID) references Employees(EmployeeID)
+);
 ```
 
 **Output:**
 
-![Output1](output.png)
+<img width="1290" height="732" alt="image" src="https://github.com/user-attachments/assets/e282729b-ad7f-4ab2-93c0-605b9eca620e" />
+
 
 **Question 2**
----
--- Paste Question 2 here
+Create a table named Products with the following constraints:
 
-```sql
--- Paste your SQL code below for Question 2
+ProductID as INTEGER should be the primary key.
+ProductName as TEXT should be unique and not NULL.
+Price as REAL should be greater than 0.
+StockQuantity as INTEGER should be non-negative.
+
+```
+create table Products(
+ProductID Integer primary key,
+ProductName Text Unique Not Null,
+Price Real check (Price>0),
+StockQuantity Integer check (StockQuantity>0)
+);
 ```
 
 **Output:**
 
-![Output2](output.png)
+<img width="1280" height="700" alt="image" src="https://github.com/user-attachments/assets/acb26c0d-0b72-4f73-97a8-996e06afe913" />
+
 
 **Question 3**
----
--- Paste Question 3 here
+Create a table named Shipments with the following constraints:
 
-```sql
--- Paste your SQL code below for Question 3
+ShipmentID as INTEGER should be the primary key.
+ShipmentDate as DATE.
+SupplierID as INTEGER should be a foreign key referencing Suppliers(SupplierID).
+OrderID as INTEGER should be a foreign key referencing Orders(OrderID).
+
+```
+Create table Shipments(
+ShipmentID INTEGER Primary Key,
+ShipmentDate Date,
+SupplierID Integer,
+OrderID INTEGER,
+Foreign Key (SupplierID) references Suppliers(SupplierID), 
+Foreign Key (OrderID) references Orders(OrderID)
+);
 ```
 
 **Output:**
 
-![Output3](output.png)
+<img width="1290" height="665" alt="image" src="https://github.com/user-attachments/assets/4f15c209-2344-4610-bcac-1d8b65b238a9" />
+
 
 **Question 4**
----
--- Paste Question 4 here
+Write a SQL query to add a new column MobileNumber of type NUMBER and a new column Address of type VARCHAR(100) to the Student_details table.
 
-```sql
--- Paste your SQL code below for Question 4
+```
+Alter table Student_details add column MobileNumber NUMBER;
+Alter table Student_details add column Address VARCHAR(100);
 ```
 
 **Output:**
 
-![Output4](output.png)
+<img width="1285" height="785" alt="image" src="https://github.com/user-attachments/assets/97a676b2-ab79-4155-9639-b1a3e172b455" />
+
 
 **Question 5**
----
--- Paste Question 5 here
+Create a table named Customers with the following columns:
 
-```sql
--- Paste your SQL code below for Question 5
+CustomerID as INTEGER
+Name as TEXT
+Email as TEXT
+JoinDate as DATETIME
+
+```
+create table Customers(
+CustomerID INTEGER,
+Name TEXT,
+Email TEXT,
+JoinDate DATETIME
+);
 ```
 
 **Output:**
 
-![Output5](output.png)
+
+<img width="1280" height="787" alt="image" src="https://github.com/user-attachments/assets/c925d65f-5cd6-4e14-adea-4bdde03b36b4" />
+
 
 **Question 6**
----
--- Paste Question 6 here
+Write an SQL query to add a new column salary of type INTEGER to the Employees table, with a CHECK constraint that ensures the value in this column is greater than 0.
 
-```sql
--- Paste your SQL code below for Question 6
+```
+Alter table Employees
+add column salary INTEGER check (salary>0);
 ```
 
 **Output:**
 
-![Output6](output.png)
+<img width="1281" height="687" alt="image" src="https://github.com/user-attachments/assets/d342fe52-ab5d-4d9c-8bc9-3781b9a37d11" />
+
 
 **Question 7**
----
--- Paste Question 7 here
 
-```sql
--- Paste your SQL code below for Question 7
+Insert a record with EmployeeID 001, Name Sarah Parker, Position Manager, Department HR, and Salary 60000 into the Employee table.
+
+```
+Insert Into Employee(EmployeeID,Name,Position,Department,Salary)
+Values('1','Sarah Parker','Manager',"HR",60000);
 ```
 
 **Output:**
 
-![Output7](output.png)
+
+<img width="1291" height="652" alt="image" src="https://github.com/user-attachments/assets/f0c125a7-d35a-4ab2-ad0e-d1f6ac42967d" />
+
 
 **Question 8**
----
--- Paste Question 8 here
 
-```sql
--- Paste your SQL code below for Question 8
+Insert all books from Out_of_print_books into Books
+
+Table attributes are ISBN, Title, Author, Publisher, YearPublished
+
+```
+Insert Into Books(ISBN,Title,Author,Publisher,YearPublished)
+Select ISBN,Title,AUthor,Publisher,YearPublished
+From Out_of_print_books;
 ```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1287" height="712" alt="image" src="https://github.com/user-attachments/assets/34239be2-7835-4eef-aaac-da31c3cd8f02" />
+
 
 **Question 9**
----
--- Paste Question 9 here
 
-```sql
--- Paste your SQL code below for Question 9
+In the Student_details table, insert a student record where some fields are NULL, another record where all fields are filled without any NULL values, and a third record where some fields are filled, and others are left as NULL.
+
+```
+Insert into Student_details('RollNo','Name','Gender','Subject','Marks')
+Values(205,'Olivia Green','F',Not null,Not null);
+Insert into Student_details('RollNo','Name','Gender','Subject','Marks') 
+Values(207,'Liam Smith','M','Mathematic',85);
+Insert into Student_details('RollNo','Name','Gender','Subject','Marks') 
+values(208,'Sophia Johns','F','Science',not null);
 ```
 
 **Output:**
 
-![Output9](output.png)
+<img width="1285" height="687" alt="image" src="https://github.com/user-attachments/assets/db21361e-e243-46e4-ad92-a37dafeada42" />
+
 
 **Question 10**
----
--- Paste Question 10 here
 
-```sql
--- Paste your SQL code below for Question 10
+Create a table named ProjectAssignments with the following constraints:
+
+AssignmentID as INTEGER should be the primary key.
+EmployeeID as INTEGER should be a foreign key referencing Employees(EmployeeID).
+ProjectID as INTEGER should be a foreign key referencing Projects(ProjectID).
+AssignmentDate as DATE should be NOT NULL.
+
+```
+create table ProjectAssignments(
+AssignmentID INTEGER primary key,
+EmployeeID Integer,
+ProjectID Integer,
+AssignmentDate Date Not null,
+foreign key (EmployeeID) references Employees(EmployeeID), 
+Foreign Key (ProjectID) references Projects(ProjectID)
+);
 ```
 
 **Output:**
 
-![Output10](output.png)
 
+<img width="1282" height="697" alt="image" src="https://github.com/user-attachments/assets/11a717ef-7343-44f8-95cc-551901c299e9" />
+
+### RESULT:
+Thus, the SQL queries to implement different types of constraints and DDL commands have been executed successfully.
 
 ## RESULT
 Thus, the SQL queries to implement different types of constraints and DDL commands have been executed successfully.
