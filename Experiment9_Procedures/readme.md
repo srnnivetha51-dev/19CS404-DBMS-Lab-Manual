@@ -76,7 +76,7 @@ EXEC find_square(6);
 Square of 6 is 36
 <img width="951" height="718" alt="image" src="https://github.com/user-attachments/assets/05fa26a3-bb63-4adc-b71e-2e3e8d61b1fc" />
 
-<img width="951" height="718" alt="image" src="https://github.com/user-attachments/assets/9f143f3c-94c7-4263-8511-331d91e952bc" />
+
 
 ---
 
@@ -107,7 +107,7 @@ SELECT get_factorial(5) FROM DUAL;
 **Expected Output:**  
 Factorial of 5 is 120
 <img width="949" height="718" alt="image" src="https://github.com/user-attachments/assets/c40d895c-7a57-4f3f-8a77-cd4d7bb6c006" />
-<img width="949" height="718" alt="image" src="https://github.com/user-attachments/assets/f8f9b4e4-f82c-438c-93b7-6204f3f28fd4" />
+
 
 ---
 
@@ -136,7 +136,7 @@ EXEC check_even_odd(12);
 **Expected Output:**  
 12 is Even
 <img width="939" height="729" alt="image" src="https://github.com/user-attachments/assets/ef390144-7ab0-4bb9-ac94-10e4641f0014" />
-<img width="939" height="729" alt="image" src="https://github.com/user-attachments/assets/a519c052-99e7-49da-a621-4fec3cf5b51e" />
+
 
 ---
 
@@ -171,7 +171,7 @@ SELECT reverse_number(1234) FROM DUAL;
 **Expected Output:**  
 Reversed number of 1234 is 4321
 <img width="981" height="723" alt="image" src="https://github.com/user-attachments/assets/97e79ef1-4114-4645-864b-41559b527563" />
-<img width="981" height="723" alt="image" src="https://github.com/user-attachments/assets/394ccb72-189c-4d32-9831-d006364611e5" />
+
 
 ---
 
