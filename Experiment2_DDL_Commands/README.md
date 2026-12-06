@@ -276,10 +276,10 @@ values(208,'Sophia Johns','F','Science',not null);
 
 Create a table named ProjectAssignments with the following constraints:
 
-AssignmentID as INTEGER should be the primary key.
-EmployeeID as INTEGER should be a foreign key referencing Employees(EmployeeID).
-ProjectID as INTEGER should be a foreign key referencing Projects(ProjectID).
-AssignmentDate as DATE should be NOT NULL.
+1.AssignmentID as INTEGER should be the primary key.
+2.EmployeeID as INTEGER should be a foreign key referencing Employees(EmployeeID).
+3.ProjectID as INTEGER should be a foreign key referencing Projects(ProjectID).
+4.AssignmentDate as DATE should be NOT NULL.
 
 ```
 create table ProjectAssignments(
@@ -300,5 +300,3 @@ Foreign Key (ProjectID) references Projects(ProjectID)
 ### RESULT:
 Thus, the SQL queries to implement different types of constraints and DDL commands have been executed successfully.
 
-## RESULT
-Thus, the SQL queries to implement different types of constraints and DDL commands have been executed successfully.
