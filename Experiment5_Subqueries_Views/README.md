@@ -37,6 +37,7 @@ DROP VIEW view_name;
 ```
 
 **Question 1**
+
 Write a SQL query to retrieve all columns from the CUSTOMERS table for customers whose salary is LESS than $2500.
 
 ```
@@ -51,6 +52,7 @@ where salary < 2500;
 
 
 **Question 2**
+
 From the following tables write a SQL query to count the number of customers with grades above the average in New York City. Return grade and count.
 
 ```
@@ -70,6 +72,7 @@ HAVING grade > (
 
 
 **Question 3**
+
 From the following tables write a SQL query to find the order values greater than the average order value of 10th October 2012. Return ord_no, purch_amt, ord_date, customer_id, salesman_id.
 
 ```
@@ -96,6 +99,7 @@ WHERE
 
 
 **Question 4**
+
 From the following tables write a SQL query to find salespeople who had more than one customer. Return salesman_id and name.
 
 ```
@@ -133,6 +137,7 @@ WHERE dosage = (SELECT MIN(dosage) FROM Medications);
 
 
 **Question 6**
+
 Write a SQL query to Retrieve the names and cities of customers who have the same city as customers with IDs 3 and 7
 
 ```
@@ -151,6 +156,7 @@ WHERE city IN (
 
 
 **Question 7**
+
 Write a SQL query to List departments with names longer than the average length
 
 ```
@@ -187,6 +193,7 @@ WHERE AGE < 30;
 
 
 **Question 9**
+
 Write a SQL query to Retrieve the names of customers who have a phone number that is not shared with any other customer.
 
 ```
